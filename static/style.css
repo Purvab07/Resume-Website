@@ -1,0 +1,159 @@
+/* ===== GOOGLE FONTS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Syne:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    background: radial-gradient(circle at top left, #1a1a2e, #0f0f1b 60%);
+    color: #eaeaea;
+    line-height: 1.7;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    background: rgba(20, 20, 35, 0.95);
+    backdrop-filter: blur(8px);
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+nav h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.6rem;
+    color: #ff7b54; /* warm food accent */
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #b8c1ec;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff7b54;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+/* ===== MAIN NAME ===== */
+h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: 3rem;
+    color: #ff7b54;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+/* ===== SECTION HEADINGS ===== */
+h2 {
+    font-size: 1.4rem;
+    margin-bottom: 18px;
+    color: #b8c1ec; /* tech lavender */
+    position: relative;
+}
+
+h2::before {
+    content: "▸";
+    color: #ff7b54;
+    margin-right: 8px;
+}
+
+/* ===== SECTION CARDS ===== */
+section {
+    background: rgba(255, 255, 255, 0.04);
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    transition: 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 25px rgba(255, 123, 84, 0.2);
+}
+
+/* ===== LISTS ===== */
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* custom bullet color */
+li::marker {
+    color: #ff7b54;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: #b8c1ec;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #ff7b54;
+}
+
+/* ===== HR ===== */
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #ff7b54, transparent);
+    margin: 50px 0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: rgba(20, 20, 35, 0.95);
+    text-align: center;
+    padding: 25px;
+    color: #b8c1ec;
+    margin-top: 80px;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2.3rem;
+    }
+
+    .container {
+        margin: 50px auto;
+    }
+}
